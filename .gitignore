@@ -1,0 +1,13 @@
+.env
+*.log
+*.log.*
+__pycache__/
+venv/
+.venv/
+*.pyc
+history*.json
+group_history*.json
+history_data/
+*.bak
+*.bak_*
+backup*/

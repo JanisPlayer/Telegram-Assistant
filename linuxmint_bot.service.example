@@ -1,0 +1,14 @@
+[Unit]
+Description=Telegram Assistant
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/linuxmint_bot
+ExecStart=/opt/linuxmint_bot/venv/bin/python /opt/linuxmint_bot/bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
