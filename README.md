@@ -101,3 +101,6 @@ requirements.txt              Python dependencies
 ## License
 
 Licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
+## Topics / Keywords
+
+`telegram-bot`, `llm`, `ai-assistant`, `gemini`, `groq`, `openrouter`, `ollama`, `searxng`, `linux-mint`, `python`, `telegram`, `web-search`, `chatbot`, `context-compression`
